@@ -29,6 +29,7 @@ p{margin:0 0 16px}.muted{color:var(--muted)}
 .figs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 18px}
 figure{margin:0}figure img{width:100%;height:210px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:4px;cursor:zoom-in;display:block}
 figcaption{font-size:13.5px;color:var(--muted);margin-top:6px}
+.video{margin:0 0 18px}.video video{width:100%;aspect-ratio:848/480;background:#000;border:1px solid var(--line);border-radius:4px;display:block}
 ol.story{padding-left:20px;margin:0 0 16px}ol.story li{margin-bottom:8px}
 .takeaway{border-left:3px solid var(--accent2);padding:4px 0 4px 16px;color:var(--muted);font-style:italic;margin:18px 0}
 .tags{font-size:14px;color:var(--muted)}.tags span{white-space:nowrap}
@@ -86,6 +87,7 @@ a:focus-visible,button:focus-visible,img:focus-visible{outline:3px solid var(--a
 <figure><img alt="LabVIEW-Blockdiagramm der ersten CAN-Ansteuerung" loading="lazy" src="nuevo35-problem.png" tabindex="0"/><figcaption data-de="Abb. 1: Erste Version der Ansteuerung in LabVIEW" data-en="Fig. 1: First version of the control in LabVIEW">Abb. 1: Erste Version der Ansteuerung in LabVIEW</figcaption></figure>
 <figure><img alt="LabVIEW-Blockdiagramm mit Ramp-up und Ramp-down" loading="lazy" src="nuevo35-solution.png" tabindex="0"/><figcaption data-de="Abb. 2: Ramp-up/Ramp-down statt hartem Stopp" data-en="Fig. 2: Ramp-up/ramp-down instead of a hard stop">Abb. 2: Ramp-up/Ramp-down statt hartem Stopp</figcaption></figure>
 </div>
+<figure class="video"><video controls muted playsinline preload="metadata" src="nuevo35-pruefstand.mp4#t=1" aria-label="Video: Motor am Prüfstand der FH Dortmund läuft, gesteuert aus LabVIEW über CAN"></video><figcaption data-de="Video: Der Motor läuft am Prüfstand. Amplitude, Run-Mode und Spannung steuere ich aus meinem LabVIEW-Programm über CAN-Konfiguration, CAN Write und CAN Read." data-en="Video: the motor running on the test bench. I control amplitude, run mode and voltage from my LabVIEW program through CAN configuration, CAN Write and CAN Read.">Video: Der Motor läuft am Prüfstand. Amplitude, Run-Mode und Spannung steuere ich aus meinem LabVIEW-Programm über CAN-Konfiguration, CAN Write und CAN Read.</figcaption></figure>
 <p class="takeaway" data-de="Was ich mitgenommen habe: Am Prüfstand zeigt sich schnell, ob die Theorie stimmt, und kleine Änderungen in der Software haben oft große Wirkung auf das ganze System." data-en="What I took away: the test bench shows you quickly whether the theory holds, and small software changes often have a big effect on the whole system.">Was ich mitgenommen habe: Am Prüfstand zeigt sich schnell, ob die Theorie stimmt, und kleine Änderungen in der Software haben oft große Wirkung auf das ganze System.</p>
 <div class="tags">LabVIEW · CAN · PEAK-CAN · MATLAB · <span data-de="Prüfstand" data-en="Test bench">Prüfstand</span></div>
 </article>
